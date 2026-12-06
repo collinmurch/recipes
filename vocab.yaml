@@ -110,6 +110,7 @@ pantry:
   black-peppercorn: {}
   brown-sugar: {}
   cajun-seasoning: {}
+  calabrian-chili-paste: {aka: [calabrian-chili-peppers, calabrian-chilies]}
   cayenne: {aka: [cayenne pepper]}
   celery-salt: {}
   chili-powder: {}
@@ -129,9 +130,11 @@ pantry:
   green-curry-paste: {}
   ground-turmeric: {aka: [turmeric]}
   harissa: {}
+  harissa-spice: {}
   honey: {}
   hot-sauce: {}
   italian-seasoning: {}
+  mafaldine: {aka: [mafaldine-pasta]}
   neutral-oil: {aka: [canola oil, grapeseed oil, vegetable oil]}
   olive-oil: {aka: [evoo, extra virgin olive oil]}
   paella-rice: {aka: [bomba-rice]}
