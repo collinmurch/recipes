@@ -1,9 +1,12 @@
 import json
 import subprocess
+from datetime import date
 
 import pytest
 
 from conftest import SALSA, TACOS, VOCAB
+from cookbook import cli as cli_module
+from cookbook import collection
 
 
 @pytest.fixture
@@ -261,7 +264,15 @@ def test_cooked_rejects_a_bad_date(cli, repo):
     assert cli(repo, "cooked", "tacos", "--date", "tuesday").code == 2
 
 
-def test_grocery_from_a_plan_skips_cooked_meals(cli, both):
+def test_grocery_from_a_plan_skips_cooked_meals(cli, both, monkeypatch):
+    # On a Sunday, undated meals fall on today and count as cooked, so pin a Wednesday.
+    class Wednesday(date):
+        @classmethod
+        def today(cls):
+            return cls(2026, 10, 14)
+
+    monkeypatch.setattr(cli_module, "date", Wednesday)
+    monkeypatch.setattr(collection, "date", Wednesday)
     cli(both, "plan", "tacos", "salsa-verde")
     cli(both, "cooked", "tacos")
     plan_id = next((both / "plans").iterdir()).stem
