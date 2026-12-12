@@ -9,6 +9,7 @@ produce:
   carrot: {}
   celery: {}
   cherry-tomato: {}
+  chive: {aka: [fresh chive]}
   cilantro: {aka: [coriander, fresh cilantro], buy: bunch of 1 cup}
   cucumber: {}
   fingerling-potato: {}
@@ -38,12 +39,13 @@ produce:
   thyme: {aka: [fresh-thyme]}
   white-onion: {}
   yellow-onion: {aka: [onion]}
+  yukon-gold-potato: {aka: [yukon gold], buy: bag of 5 lb}
 
 meat:
   andouille-sausage: {aka: [andouille], protein: pork}
   beef-tenderloin: {aka: [beef tenderloin steak, filet mignon], protein: beef}
   chicken-breast: {aka: [boneless skinless chicken breast], protein: chicken}
-  chicken-thigh: {protein: chicken}
+  chicken-thigh: {aka: [boneless skinless chicken thigh], protein: chicken}
   chicken-wing: {protein: chicken}
   ground-turkey: {protein: turkey}
   italian-sausage: {protein: pork}
@@ -66,12 +68,15 @@ dairy:
   heavy-cream: {aka: [heavy whipping cream]}
   parmesan: {aka: [parmigiano reggiano]}
   sliced-cheese: {aka: [cheese, cheese slice]}
+  sour-cream: {}
+  whole-milk: {}
 
 bakery:
   baguette: {}
   ciabatta: {}
   corn-tortilla: {}
   crusty-bread: {}
+  dinner-roll: {}
   rustic-sandwich-bread: {aka: [sandwich-bread], buy: loaf of 1 lb}
   sourdough: {aka: [sourdough bread]}
 
@@ -86,9 +91,11 @@ aisles:
   chicken-broth: {aka: [chicken stock], buy: carton of 4 cups}
   chickpea: {}
   coconut-milk: {}
+  dried-cranberry: {}
   jasmine-rice: {}
   lard: {}
   long-grain-white-rice: {aka: [long-grain rice, white rice]}
+  pecan: {}
   pesto: {}
   quinoa: {}
   roasted-red-pepper: {}
@@ -104,6 +111,7 @@ liquor:
 pantry:
   all-purpose-flour: {aka: [flour]}
   allspice-berry: {}
+  apple-cider-vinegar: {}
   balsamic-vinegar: {}
   bay-leaf: {}
   black-pepper: {aka: [ground black pepper, pepper]}
@@ -135,6 +143,8 @@ pantry:
   hot-sauce: {}
   italian-seasoning: {}
   mafaldine: {aka: [mafaldine-pasta]}
+  maple-syrup: {}
+  mayonnaise: {}
   neutral-oil: {aka: [canola oil, grapeseed oil, vegetable oil]}
   olive-oil: {aka: [evoo, extra virgin olive oil]}
   paella-rice: {aka: [bomba-rice]}
@@ -151,6 +161,7 @@ pantry:
   sun-dried-tomato: {}
   tomato-paste: {}
   water: {}
+  whole-grain-mustard: {}
 
 bar:
   angostura-bitters: {aka: [angostura]}
