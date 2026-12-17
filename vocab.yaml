@@ -12,6 +12,7 @@ produce:
   chive: {aka: [fresh chive]}
   cilantro: {aka: [coriander, fresh cilantro], buy: bunch of 1 cup}
   cucumber: {}
+  fennel: {}
   fingerling-potato: {}
   garlic: {buy: head of 10 cloves}
   ginger: {aka: [fresh ginger, ginger root]}
@@ -121,6 +122,7 @@ pantry:
   calabrian-chili-paste: {aka: [calabrian-chili-peppers, calabrian-chilies]}
   cayenne: {aka: [cayenne pepper]}
   celery-salt: {}
+  celery-seed: {}
   chili-powder: {}
   cornstarch: {}
   crushed-tomato: {aka: [crushed tomatoes]}
@@ -164,6 +166,7 @@ pantry:
   tomato-paste: {}
   water: {}
   whole-grain-mustard: {}
+  whole-peeled-tomato: {}
 
 bar:
   angostura-bitters: {aka: [angostura]}
