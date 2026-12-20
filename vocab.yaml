@@ -44,6 +44,7 @@ produce:
 
 meat:
   andouille-sausage: {aka: [andouille], protein: pork}
+  beef-chuck-roast: {aka: [chuck-roast], protein: beef}
   beef-tenderloin: {aka: [beef tenderloin steak, filet mignon], protein: beef}
   chicken-breast: {aka: [boneless skinless chicken breast], protein: chicken}
   chicken-thigh: {aka: [boneless skinless chicken thigh], protein: chicken}
@@ -167,6 +168,7 @@ pantry:
   water: {}
   whole-grain-mustard: {}
   whole-peeled-tomato: {}
+  worcestershire-sauce: {}
 
 bar:
   angostura-bitters: {aka: [angostura]}
