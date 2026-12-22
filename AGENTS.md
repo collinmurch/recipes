@@ -8,8 +8,6 @@ Everything goes through one script, which needs Python 3.10+ and PyYAML (`python
 python3 scripts/recipes.py <command>
 ```
 
-Run it from the repo root exactly like that, with no `cd` or `&&` in front, so the project's allow rules match and it runs without asking.
-
 Use it for anything it has a command for instead of editing `vocab.yaml` or plans by hand. Read [docs/format.md](docs/format.md) before writing or editing a recipe.
 
 ## Commands
@@ -73,7 +71,7 @@ Map from those fields; don't invent any.
 
 Run `publish "<message>"` once, with a plain message like `Add carnitas; plan week of 2026-10-12`. It checks the whole collection, makes one commit, rebases onto `main` if it moved, and pushes. CI re-runs the checks and publishes the site. Changes to the tool itself aren't included; commit those by hand.
 
-If `publish --check` failed at the start of the session, there's no push access: finish the work, then give the user the changed files and the `publish` command to run where they can push.
+If `publish` says it can't push, there's no push access: give the user the changed files and the `publish` command to run where they can push.
 
 ## Changing the skill
 
